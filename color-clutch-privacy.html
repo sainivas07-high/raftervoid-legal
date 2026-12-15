@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Color Clutch | Rafter Void Studios</title>
+  <title>Privacy Policy — Color Clutch</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -13,67 +13,52 @@
       margin: 0;
       padding: 24px 16px;
     }
-    .container {
+    main {
       max-width: 780px;
       margin: 0 auto;
       background: #ffffff;
-      padding: 36px 28px;
-      border-radius: 10px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+      padding: 32px 28px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
     }
-    h1 {
-      margin-top: 0;
-      font-size: 1.9rem;
-      color: #111827;
-    }
-    h2 {
-      margin-top: 28px;
-      font-size: 1.2rem;
-      color: #111827;
-      border-bottom: 1px solid #e5e7eb;
-      padding-bottom: 6px;
-    }
-    p, li {
-      font-size: 0.98rem;
-    }
-    .meta {
-      color: #4b5563;
-      font-size: 0.92rem;
-      margin-bottom: 24px;
-    }
-    a {
-      color: #2563eb;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
+    h1 { margin-top: 0; color: #111827; font-size: 1.9rem; }
+    h2 { margin-top: 28px; color: #111827; font-size: 1.2rem; }
+    .meta { color: #4b5563; font-size: 0.95rem; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    a { color: #2563eb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="container">
+  <main>
     <h1>Privacy Policy</h1>
     <div class="meta">
-      <strong>App:</strong> Color Clutch (<code>com.raftervoid.colorclutch</code>)<br />
+      <strong>App:</strong> Color Clutch (com.raftervoid.colorclutch)<br />
       <strong>Developer:</strong> Rafter Void Studios<br />
-      <strong>Effective Date:</strong> December 7, 2026
+      <strong>Effective Date:</strong> December 15, 2026
     </div>
 
     <p>
-      This Privacy Policy describes how <strong>Rafter Void Studios</strong> ("we", "us", or "our") handles information when you play the mobile game <strong>Color Clutch</strong>.
+      This Privacy Policy describes how Rafter Void Studios ("we", "us", or "our") handles information when you play the mobile game <strong>Color Clutch</strong>.
     </p>
 
     <h2>1. Information We Collect Directly</h2>
     <p>
-      <strong>Color Clutch</strong> does not require account registration, login, or personal profile creation, and we do not operate external servers that collect or store your personal information.
+      Color Clutch does not require account registration, login, or personal profile creation, and we do not operate external servers that collect or store your personal information.
     </p>
     <p>
-      Gameplay progress—such as high scores, in-game diamonds, unlocked or equipped themes, and audio/haptics preferences—is stored locally on your device.
+      Gameplay progress—such as high scores, in-game diamonds, unlocked or equipped themes, tutorial completion status, and audio/haptics preferences—is stored locally on your device.
     </p>
 
-    <h2>2. Third-Party Services &amp; Advertising (Google AdMob)</h2>
+    <h2>2. Third-Party Services, Advertising &amp; Analytics</h2>
     <p>
-      <strong>Color Clutch</strong> displays interstitial and optional rewarded video advertisements provided by <strong>Google AdMob</strong> (Google LLC) to support the game. Even though Rafter Void Studios does not directly collect your personal data, the Google Mobile Ads SDK may automatically collect and share certain device and usage data for advertising, ad performance measurement, analytics, and fraud prevention, including:
+      To support the game, fix bugs, and improve gameplay balance, Color Clutch integrates official Google LLC SDKs. Even though Rafter Void Studios does not directly collect personally identifiable information, these third-party services may automatically collect certain pseudonymous device, usage, and diagnostic data:
+    </p>
+
+    <h3>A. Advertising (Google AdMob)</h3>
+    <p>
+      Color Clutch displays interstitial and optional rewarded video advertisements provided by Google AdMob (Google LLC). The Google Mobile Ads SDK may automatically collect and share data for advertising, ad performance measurement, analytics, and fraud prevention, including:
     </p>
     <ul>
       <li><strong>Device or other identifiers:</strong> such as the Android Advertising ID and App Set ID.</li>
@@ -81,13 +66,27 @@
       <li><strong>App interactions:</strong> such as app launches, ad views, and ad taps.</li>
       <li><strong>Diagnostics:</strong> such as crash logs and SDK performance metrics.</li>
     </ul>
+
+    <h3>B. Analytics &amp; Crash Reporting (Google Firebase)</h3>
     <p>
-      All data collected by the Google Mobile Ads SDK is encrypted in transit using Transport Layer Security (TLS/HTTPS). You can review how Google handles data in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+      Color Clutch uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong> (provided by Google LLC) to understand gameplay engagement (such as tutorial progress, modes played, wave progression, scores, shop unlocks, and ad interactions) and to detect and resolve technical crashes. Firebase SDKs may automatically collect:
+    </p>
+    <ul>
+      <li><strong>App interactions &amp; gameplay events:</strong> anonymous in-game funnel and session telemetry.</li>
+      <li><strong>Crash logs &amp; diagnostics:</strong> crash stack traces, device model, OS version, and app state at the time of a crash.</li>
+      <li><strong>Device or other identifiers:</strong> pseudonymous Firebase App Instance IDs and Crashlytics installation UUIDs.</li>
+      <li><strong>Approximate location:</strong> country/region estimated from IP address.</li>
+    </ul>
+    <p>
+      All data transmitted by Google Mobile Ads and Firebase SDKs is encrypted in transit using Transport Layer Security (TLS/HTTPS). You can review Google's practices in
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>,
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>, and
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>.
     </p>
 
     <h2>3. Advertising Consent &amp; Your Privacy Choices</h2>
     <p>
-      Where required by regional privacy laws (including the EEA, UK, and applicable US states), <strong>Color Clutch</strong> presents Google's User Messaging Platform (UMP) consent dialog so you can choose whether to allow personalized ads or manage ad preferences.
+      Where required by regional privacy laws (including the EEA, UK, and applicable US states), Color Clutch presents Google's User Messaging Platform (UMP) consent dialog so you can choose whether to allow personalized ads or manage ad preferences.
     </p>
     <ul>
       <li><strong>Update Consent In-App:</strong> Eligible users can review or change their advertising consent choices at any time from the Privacy Options setting inside Color Clutch.</li>
@@ -96,20 +95,20 @@
 
     <h2>4. Data Retention &amp; Deletion</h2>
     <p>
-      Because Rafter Void Studios does not create user accounts or store personal data on external servers, we do not retain any personal user records. You can permanently delete all locally stored gameplay data at any time by clearing the app's storage in your Android device settings or uninstalling <strong>Color Clutch</strong>.
+      Because Rafter Void Studios does not create user accounts or store personal data on external servers, we do not retain any personal user records. You can permanently delete all locally stored gameplay data at any time by clearing the app's storage in your Android device settings or uninstalling Color Clutch.
     </p>
     <p>
-      For data processed by Google AdMob, retention and deletion are governed by Google's privacy policies and your Google Account / Android Ad settings. If you have any privacy or deletion inquiries, contact us using the email below.
+      For data processed by Google AdMob and Google Firebase (Analytics and Crashlytics), retention and deletion are governed by Google's privacy policies and your Google Account / Android device settings. If you have any privacy or deletion inquiries, contact us using the email below.
     </p>
 
     <h2>5. Data Security</h2>
     <p>
-      We take reasonable steps to protect user privacy by minimizing data collection, keeping game save data strictly local on your device, and relying on Google's official Mobile Ads SDK, which encrypts transmitted data in transit over HTTPS/TLS.
+      We take reasonable steps to protect user privacy by minimizing data collection, keeping game save data strictly local on your device, and relying on Google's official Mobile Ads and Firebase SDKs, which encrypt all transmitted data in transit over HTTPS/TLS.
     </p>
 
     <h2>6. Children's Privacy</h2>
     <p>
-      <strong>Color Clutch</strong> is intended for a general audience and is not directed to children under the age of 13 (or the minimum age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has provided personal information, please contact us at <a href="mailto:raftervoidstudios@gmail.com">raftervoidstudios@gmail.com</a> so we can address it promptly.
+      Color Clutch is intended for a general audience and is not directed to children under the age of 13 (or the minimum age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you are a parent or guardian and believe a child has provided personal information, please contact us at <a href="mailto:raftervoidstudios@gmail.com">raftervoidstudios@gmail.com</a> so we can address it promptly.
     </p>
 
     <h2>7. Changes to This Privacy Policy</h2>
@@ -123,6 +122,6 @@
       <strong>Rafter Void Studios</strong><br />
       Email: <a href="mailto:raftervoidstudios@gmail.com">raftervoidstudios@gmail.com</a>
     </p>
-  </div>
+  </main>
 </body>
 </html>
